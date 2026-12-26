@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="Thrust stand: measuring a model rocket motor's thrust curve" width="100%">
+  <img src="docs/images/test_night.jpg" alt="STA Club members running a static motor test on the rooftop test stand at night, with a laptop logging data" width="100%">
 </p>
+<p align="center"><sub>A static motor test on the STA Club rooftop stand at KMUTT, with the laptop logging the load cell. Photo: STA Club.</sub></p>
 
 <p align="center">
   <img alt="sensor" src="https://img.shields.io/badge/sensor-20%20kg%20load%20cell-222222?style=flat-square">
@@ -21,6 +22,8 @@
 Before a motor flies, you want its thrust curve: how hard it pushes and for how long. The area under that curve, the total impulse, decides how high the rocket goes. This stand measures it on the bench.
 
 ## How it works
+
+<img src="docs/images/hero.png" alt="Thrust stand: measuring a model rocket motor's thrust curve" width="100%">
 
 ![Load cell and HX711 into an Arduino, a Tk app for live plotting, then analysis and total impulse. Diagram by the author.](docs/images/flow.png)
 
